@@ -59,6 +59,9 @@ Why all the divisions?
 
 Well, it probably all stems from something called **cognitive bias**, i.e., the feeling that "I'm special" in some way. Here are two examples:
 
+Examples of cognitive bias
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 * **The coin-flip experiment**.  Image having 1000 people, each with a coin.  Everyone flips a coin, everyone who didn't flip heads, sit down.  Here's how statistics says the flips would probably come out:
 
 #. 500 people sit down.
@@ -80,14 +83,20 @@ But if you repeat the experiment 10 minutes later, it's *very* likely that someb
 
 But think about that: most of the life on *Earth* doesn't have a face.  And we expect that aliens, from another planet, that don't even share any DNA with us, *at all*, will have faces.  Hmm.
 
-Add to this the *cultural bias* drawn from all those divisions above (e.g., "I'm XYZ religion, so I'm more deserving than these other people."), and our human biases get *really* ugly.
+Cultural bias
+~~~~~~~~~~~~~
+
+Add to this the *cultural bias* drawn from all those divisions above (e.g., "I'm XYZ religion, so I'm more deserving than these other people."), and our human biases get *really* ugly. Cultural bias is like cognitive bias, but it derives from a source more local than just "being human."  We assume that everyone who matches us on all the characteristics in the long list above is "good," and everyone else is "evil."  Oh, we put degrees to it, but that's the gist of it.
 
 ----------------------------
 
 What to do about it?
 --------------------
 
-When I was younger, I found this "Program for Life," written by Tom Rettig, who used to play "Timmy" on the original "Lassie" TV show.  In later life, he overcame drugs and became quite the computer programmer, using a language called DBase IV.  So you could try to follow a program like his:
+When I was younger, I found this "Program for Life," written by Tom Rettig, who used to play "Timmy" on the original "Lassie" TV show.  In later life, he overcame drugs and became quite the computer programmer, using a language called DBase IV.  So you could try to follow a program like his, although that's difficult, because it's a set of *external* morals.
+
+A Program for Life by Tom Rettig
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ::
 
@@ -131,4 +140,64 @@ When I was younger, I found this "Program for Life," written by Tom Rettig, who 
     RETURN
 
 
-Here's more text
+A personal credo
+~~~~~~~~~~~~~~~~
+
+The alternative is to develop your own, personal *rejoinder*, that is, your own personal way of looking at life, that's based in your natural attitudes, ambitions, desires, thoughts, etc..  Focusing on the best parts of your nature, of course.  I've got one that's easier for *me* to follow.
+
+-----
+
+.. admonition:: I am not your guru
+
+  I've worked out these ideas for myself, based on my life experience, genetic predispositions, and just my general attitudes about life.
+  Don't get caught up in copying them unless you can first prove that they work for you.  It's better to have *no* credo than to use a credo   
+  that doesn't fit.
+
+------
+
+.. list-table::
+   :widths: 20 80 200
+   :header-rows: 1
+
+   * - Principle
+     - Precept
+     - Reasoning
+   * - Simplicity
+     - Keep it simple
+     - It's cheaper and easier to carry around.
+   * - Specialization
+     - Do one thing well
+     - Multitasking is a lie.
+   * - Connection
+     - Network
+     - You were literally born to connect.
+   * - Honesty
+     - Say what you mean.
+     - Nothing is *truer* than the truth.
+   * - Adapability
+     - Hack
+     - Trial and error is the only way to learn.
+   * - Authenticity
+     - Be who you are
+     - Even a bent wire can carry a great light.
+   * - Technology
+     - Use leverage
+     - A bigger hammer is rarely the answer
+   * - Self-reliance
+     - Use what you have
+     - It's silly to dig for diamonds with a gold shovel.
+   * - Faith
+     - Have faith
+     - All things really are possible, except maybe skiiing through a revolving door.
+   * - Skepticism
+     - Don't drink the Kool-Aid
+     - All claims for the "one true way" seem to require constant indoctrination.
+   * - Initiative
+     - Patch it now
+     - The "next big thing" is rarely next, big, or even much of a thing.
+   * - Foresight
+     - Think ahead
+     - Plans fail. Contingency plans work. 'Nuff said.
+
+
+
