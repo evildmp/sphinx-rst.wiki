@@ -190,7 +190,7 @@ The alternative is to develop your own, personal *rejoinder*, that is, your own 
    * - Technology
      - Use leverage
      - A bigger hammer is rarely the answer
-     - Sometimes a bigger hammer does to the job, though.  Admit it when that's the case.
+     - Sometimes a bigger hammer does the the job, though.  Admit it when that's the case.
    * - Self-reliance
      - Use what you have
      - It's silly to dig for diamonds with a gold shovel.
