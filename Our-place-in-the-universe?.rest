@@ -156,48 +156,61 @@ The alternative is to develop your own, personal *rejoinder*, that is, your own 
 ------
 
 .. list-table::
-   :widths: 20 80 200
+   :widths: 20 80 150 150
    :header-rows: 1
 
    * - Principle
      - Precept
      - Reasoning
+     - Qualifications
    * - Simplicity
      - Keep it simple
      - It's cheaper and easier to carry around.
+     - Use universal tools, where possible, so the carry isn't too heavy.
    * - Specialization
      - Do one thing well
      - Multitasking is a lie.
+     - Do one thing well *at a time* is probably closer to the truth.
    * - Connection
      - Network
      - You were literally born to connect.
+     - Relationships are about what you can *give*, not what you can *get*.
    * - Honesty
      - Say what you mean.
      - Nothing is *truer* than the truth.
+     - Notice it's tru*er*; that's why we call objective truths *theories*.
    * - Adapability
      - Hack
      - Trial and error is the only way to learn.
+     - But keep a voltmeter handy, so you don't become a memorable lesson in failure.
    * - Authenticity
      - Be who you are
      - Even a bent wire can carry a great light.
+     - *Authentic* doesn't mean *brash*.  You don't have to bring every dish you have to every party.
    * - Technology
      - Use leverage
      - A bigger hammer is rarely the answer
+     - Sometimes a bigger hammer does to the job, though.  Admit it when that's the case.
    * - Self-reliance
      - Use what you have
      - It's silly to dig for diamonds with a gold shovel.
+     - On the other hand, if the diamonds aren't worth much, they are *great* at digging out gold ore.
    * - Faith
      - Have faith
      - All things really are possible, except maybe skiiing through a revolving door.
+     - *Faith* to me means *accepting a reasonable assumption when there's no available evidence*.
    * - Skepticism
      - Don't drink the Kool-Aid
      - All claims for the "one true way" seem to require constant indoctrination.
+     - Basically, you can only do so many things with a Swiss Army knive, no matter how big it is.
    * - Initiative
      - Patch it now
      - The "next big thing" is rarely next, big, or even much of a thing.
+     - Be sure to include others who have vested interests; just don't let them stall the plane.
    * - Foresight
      - Think ahead
-     - Plans fail. Contingency plans work. 'Nuff said.
+     - Plans fail. Contingency plans work.
+     - One of my friends says, "There is always a plan.  The plan *will* change, but there is always a plan."
 
 -----
 
