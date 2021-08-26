@@ -1,0 +1,134 @@
+============
+Our Place in the Universe
+============
+
+Here is a brief morphological breakdown of the universe as we know it, along with all the stuff we make up to try and fill it.
+
+The observable universe
+-----------------------
+
+The observable universe is what we can see with our best telescopes (think *Hubble*).  We think it's about 13.8 billion years old, but that's because **that's how far we can see**.  It could be a lot older, and we're *just not seeing the light yet*.
+
+Galaxies
+~~~~~~~~
+
+A lot of stuff is clustered into galaxies.  There are wandering stars, and wandering black holes (pretty scary), and maybe there's something called **dark matter**, but we can't see that, because it's, well, *dark*.
+
+Anyway, most of the matter in the universe that we can see is clustered together.  We have no clue why this is.
+
+Star Systems
+~~~~~~~~~~~~
+
+There are star systems, which are collections of things that travel through space with a star.  For example, our own sun travels through space with not *only* our solar system, but apparently *also* a shield of icy asteroids known as the **Oort Cloud**.  It's waaay out there, in front of us as we travel, but we haven't run into it, so it must be traveling with us.  We hope.
+
+Planetary systems
+^^^^^^^^^^^^^^^^^
+
+Our solar system is a planetary system, a group of eight (or nine?) planets that orbit the Sun.  Actually, the "orbit" part is a lot weirder than you'd think, because it's really not circular at all.  After all, the sun is moving, so it's a lot more like DNA than you'd ever imagine (https://www.youtube.com/watch?v=0jHsq36_NTU&t=26s).
+
+Planets
+.......
+Now we're down to the brass tacks, aren't we?  Earth.  Our home.  The only planet in the universe with life on it, so far as we know (but, of course, it's a big universe).  I often wonder, very briefly, why aliens really haven't visited us yet.  Then I look around at how we behave, and I'm *pretty sure* they're out there, they're just avoiding us, with good reason.
+
+Spurious Subdivisions
+'''''''''''''''''''''
+We can't just leave it at "planet."  We're known as the only intelligent life in the universe, but we still have to divide ourselves up into countries, and regions, and....well, here's a list of ways we divide ourselves, one from another:
+
+* countries
+* regions
+* languages
+* dialects
+* religions
+* skin color
+* other genetic characteristics that amount to *race*
+* gender
+* sexual orientation (see *religions*)
+* intelligence
+* power
+* money
+* creativity / artistic ability
+* mental / physical handicaps, or lack thereof
+* political parties
+
+This list could go on *for a really long time*, I'm quite sure.
+
+---------------
+
+Why all the divisions?
+----------------------
+
+Well, it probably all stems from something called **cognitive bias**, i.e., the feeling that "I'm special" in some way. Here are two examples:
+
+* **The coin-flip experiment**.  Image having 1000 people, each with a coin.  Everyone flips a coin, everyone who didn't flip heads, sit down.  Here's how statistics says the flips would probably come out:
+
+#. 500 people sit down.
+#. 250 sit down.
+#. 125 sit down.
+#. 63 sit down.
+#. 31 sit down.
+#. 16 sit down.
+#. 8 sit down.
+#. 4 sit down.
+#. 2 sit down.
+#. 1 sit down. 
+
+This leaves one person standing.  The press rushes over to this one person and asks, "How are you feeling right now?"  They answer, "Feeling great!  About halfway through, I knew I had this whole 'throwing-heads-every-time' karma going on.  I have lots of karma like that."
+
+But if you repeat the experiment 10 minutes later, it's *very* likely that somebody else will be the one left standing. Hmm.
+
+* **The faces on Mars**. When the first Mars lander got there, the orbiter supporting it took lots of pictures.  One of those pictures showed a rock formation, partially in shadow, that looked like a face.  "Monuments on Mars!  There were ancient Martians."  
+
+But think about that: most of the life on *Earth* doesn't have a face.  And we expect that aliens, from another planet, that don't even share any DNA with us, *at all*, will have faces.  Hmm.
+
+Add to this the *cultural bias* drawn from all those divisions above (e.g., "I'm XYZ religion, so I'm more deserving than these other people."), and our human biases get *really* ugly.
+
+----------------------------
+
+What to do about it?
+--------------------
+
+When I was younger, I found this "Program for Life," written by Tom Rettig, who used to play "Timmy" on the original "Lassie" TV show.  In later life, he overcame drugs and became quite the computer programmer, using a language called DBase IV.  So you could try to follow a program like his:
+
+::
+
+    USE Yourself exclusive
+
+    SET TALK OFF
+    CLEAR
+
+    DO WHILE ALIVE
+
+    STORE "LOVE" TO heart
+    STORE "health" TO body
+    STORE "peace" TO mind
+    STORE "compassion" TO others
+    STORE "esteem" TO self
+    STORE "faith" TO God
+
+    REPLACE Negative WITH Positive , ;
+    Judgment WITH Acceptance , ;
+    Resentment WITH Forgiveness
+ 
+    REPLACE Hopelessness WITH Choice , ;
+    Confusion WITH Clarity , ;
+    Procrastination WITH Participation
+ 
+    REPLACE Separation WITH Connection , ;
+    Lack WITH Abundance , ;
+    Sorrow WITH Celebration
+ 
+    @ all, times SAY your_truth
+
+    If its_time
+       EXIT
+    ENDIF
+
+    ENDDO
+
+    SAVE TO Always
+    CLEAR ALL
+
+    RETURN
+
+
+Here's more text
