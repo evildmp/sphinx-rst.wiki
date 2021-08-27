@@ -1,3 +1,7 @@
+===================================
+What this is and what to do with it
+===================================
+
 This is part of the `Getting started with Sphinx and reStructuredText tutorial <https://get-started-with-sphinx-and-rst.readthedocs.io>`_ (which is powered by https://github.com/evildmp/sphinx-rst).
 
 The `Discover rST basics <https://get-started-with-sphinx-and-rst.readthedocs.io/discover-rst-basics/>`_ page will explain what to here.
