@@ -46,6 +46,7 @@ toi = middle (of an event)
 boi = oxen
 c-oi = that I shall
 moi = soft (masculine plural)
+put = I stink
 
 English:
 ........
@@ -53,14 +54,18 @@ English:
 toy = playing object
 boy = male child
 coy = pretending to be shy; reluctant to disclose
-
-English *put* = Romanian *I stink*.
-'''''''''''''''''''''''''''''''''''
+put = place (verb)
 
 Same meaning, different sound patterns:
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. image:: images/house.png
+  :width: 400
 
-
+English: *house*
+French: *maison*
+Russian: *dom* 
+Spanish: *casa*
+Bangla: *ghor*
 
 
