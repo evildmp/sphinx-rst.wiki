@@ -107,20 +107,29 @@ Knowledge of possible sentences
 Linguistic knowledge
 --------------------
 
-Competence 
-~~~~~~~~~~
+.. list-table:: 
+   :widths: 50 50
+   :header-rows: 1
 
-* What we know about a language.
-* Mostly unconscious.
-
-Performance
-~~~~~~~~~~~
-
-* How we use our knowledge about language in actual speech production and comprehension.
-* Affected by physical constraints. 
+   * - Competence
+     - Performance
+   * - What we know about a language.
+     - How we use our knowledge about language in actual speech production and comprehension.
+   * - Mostly unconscious.
+     - Affected by physical constraints.
 
 What is grammar?
 ================
+
+.. list-table::
+   :widths: 33 33 33
+   :header-rows: 1
+
+   * - Prescriptive grammar
+     - Descriptive grammar
+     - **Universal grammar**
+   * - prescribes what should be
+     - describes what is
 
 Prescriptive grammar
 --------------------
