@@ -1,0 +1,72 @@
+================
+Create a shipper
+================
+
+At this step, you'll learn how to create a new shipper in SampleApp - a web application that powers the SampleCompany's operations.
+
+Before you start
+================
+
+Here are some things to know before you begin this process.
+
+Prerequisites
+~~~~~~~~~~~~~
+
+You completed the previous step: `Step 0 <https://example.com>`_.
+
+Create a new shipper
+====================
+
+Ordinary paragraph text. Lorem ipsum dolor sit amet, consectetur adipiscing
+elit. Maecenas tempus, dui in pharetra luctus, turpis nisl rhoncus tellus,
+vitae gravida nibh odio nec diam. Fusce non mi ut odio accumsan ultricies ut
+nec nulla. Phasellus nec odio sit amet neque dignissim tempor eget non ex.
+Aliquam sed lacinia lectus, eu congue est. Ut ac dignissim risus.
+
+Out-of-the-blue code sample
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+::
+
+    @aperture.setter
+    def aperture(self, value):
+        if value == "A":
+            self.exposure_control_system.mode = "Shutter priority"
+
+        elif not 1.7 <= value <= 16:
+            raise self.ApertureOutOfRange
+
+        else:
+            self.exposure_control_system.mode = "Manual"
+            self.exposure_control_system.aperture_set_lever.aperture = value
+
+        self._aperture = value
+
+Table
+~~~~~
+.. list-table::
+   :widths: 20 20 30
+   :header-rows: 1
+
+   * - Web framework
+     - Language
+     - First release
+   * - Django
+     - Python
+     - July 2005
+   * - Ruby on Rails
+     - Ruby
+     - August 2004
+   * - Laravel
+     - PHP
+     - June 2011
+
+
+Configure notifications
+=======================
+
+.. note::
+
+   Please turn the lights off if you are the last to leave.
+
+   As well as ``note``, you can use ``attention``, ``caution``, ``danger``,
+   ``error``, ``hint``, ``important``, ``tip``, ``warning``, ``seealso``.
