@@ -1,21 +1,19 @@
-==========
-Page title
-==========
+==========================
+Otterscan - Block Explorer
+==========================
 
-Heading
-=======
+Otterscan is an Ethereum block explorer designed to be run locally along with Erigon.
 
-Sub-heading
------------
+Entirely based on open source code, it is blazing fast and fully private since it works on your local machine. The user interface is intentionally very similar, but with many improvements, to the most popular Ethereum block explorer to make it easy to locate where the information is.
 
-Sub-sub-heading
-~~~~~~~~~~~~~~~
+https://github.com/wmitsuda/otterscan
 
-Sub-sub-sub-heading
-^^^^^^^^^^^^^^^^^^^
+.. image:: https://imgur.com/eugjywe.png
+   :width: 600
 
-Sub-sub-sub-sub-heading
-.......................
+Installation instructions
+-------------------------
 
-Sub-sub-sub-sub-sub-heading
-'''''''''''''''''''''''''''
+To install Otterscan follow the instructions on its official Github repository:
+
+https://github.com/wmitsuda/otterscan/blob/develop/docs/install.md
