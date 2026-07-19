@@ -1,0 +1,47 @@
+========================
+W24 in Technical Writing
+========================
+
+Start of Project 1
+==================
+This project entails the development of documentation for data models and reports built for marketing teams. 
+
+Toolset
+-------
+* Git and Sphinx for writing and version-controlling of documentation structures
+* Slack for cross-communication between the marketing, data, and technical writing teams
+* PowerBI desktop to fact-check technical statements and product promises
+
+Interactions
+------------
+.. list-table::
+    :widths: 20 20 30
+    :header-rows: 1
+
+    * - Date
+      - Participants
+      - Notes
+    * - 2026-06-01
+      - Maria, Chris, John
+      - Agreed on the different tutorials to be built
+    * - 2026-06-03
+      - Maria, John
+      - Tracked progress on the tutorials projects
+    * - 2026-06-04
+      - Maria, Chris
+      - Tutorials published
+
+Pending Items
+-------------
+#. Write reference pages covering PowerBI dimension and measure descriptions
+#. Meet with digital marketing experts to plan the development of how-to guides that are relevant to their teams' portfolios 
+ 
+.. important:: 
+    Azure accounts need to be created for all end-users of these reports. Different security groups have been created to implement row-level security. 
+
+.. admonition:: Security notice
+    Disallow external email domains from being added to PowerBI and Fabric workspaces.
+
+-------
+
+For more information, see `test destination <https://www.google.com>`_. 
